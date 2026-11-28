@@ -60,9 +60,9 @@ h1{
 }
 
 .section2{
-    length:100px;
+    /* length:100px; */
     margin:0 0 0 5px;
-    margin: 0 0 0 50px;
+    /* margin: 0 0 0 50px; */
    
 }
 
@@ -127,7 +127,7 @@ nav{
     list-style: none;
     margin-top:0;
     /* display:flex; */
-
+    justify-content: center;
 }
 
 nav ul{
@@ -140,9 +140,6 @@ nav ul{
 #final-project a{
     color:green;
     /* background-color: black; */
-}
-nav{
-    justify-content: center;
 }
 
 nav ul li {
