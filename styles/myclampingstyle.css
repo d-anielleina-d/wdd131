@@ -1,0 +1,24 @@
+/* body{background-color: green;} */
+h1{
+    text-align: center;
+}
+.card{
+    background-color: pink;
+    width: 100vh;
+    height: 100vh;
+     width: clamp(15ch, 50%, 25ch);
+    
+}
+
+.boxunder{
+   
+    background-color: yellow;
+    display: grid;
+    place-items: center;
+    margin:0 0 0 25px
+}
+.house{
+    background-color: purple;
+    resize:both;
+    overflow:auto;
+}

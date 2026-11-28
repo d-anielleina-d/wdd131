@@ -1,0 +1,195 @@
+body{
+    background-color:ivory;
+     font-family: "Agrave Pro", cursive;
+     font-weight: 700;
+     /* background-color: pink; */
+}
+header{
+    background:green;
+}
+
+h1{
+    /* font-size: 31px; */
+    font-weight:300;
+    text-align: center;
+}
+
+.card{
+   border: 1px solid black; 
+   border-radius:1%;
+  }
+
+  .section1{
+    margin-left: 60px;
+    margin-bottom: 20px;
+  }
+
+  .aboutme{
+    /* position:; */
+    display:flex;
+    align-items: flex-start;
+    gap:15px;
+    margin:0 10px 0 0
+}
+
+#aboutimg{
+    /* position:static; */
+    /* width: 200px; */
+    /* height: auto; */
+    /* float:right;
+    display: inline;
+    top:120px; */
+    /* clear:both; */
+    /* right:8px; */
+    
+}
+
+.abujanaija{
+    /* position: relative; */
+    display:flex;
+    align-items: flex-start;
+    gap:15px;
+    margin:0 0 0 10px
+}
+
+#abujaimg{
+    /* position:absolute;
+    top:40px;
+    left:10px;
+    z-index:0; */
+}
+
+.section2{
+    length:100px;
+    margin:0 0 0 5px;
+    margin: 0 0 0 50px;
+   
+}
+
+#h3am, .h3wd{
+    background-color: green;
+    /* width: 200px; */
+    text-align: center;
+    border-radius: 40%;
+    margin:  0;
+}
+
+.abujah3{
+    
+    /* border-radius: 60%; */
+    /* padding-bottom: 5px; */
+    border-bottom:1px solid palegreen ;
+    text-align: center;
+    /* max-width: 190px; */
+    
+    
+}
+
+
+/* .firststp{position: relative;
+
+}
+#firstimg{
+    position: absolute;
+    top:450px;
+    right: 250px;
+} */
+
+p{
+    margin:0 9px;
+    font-weight: 100;
+    clear:both;
+}
+img{
+    /* float:none; */
+    max-width: 100%;
+    display:block;
+    height:auto;
+}
+
+span{
+    margin-bottom: 0;
+    padding: 5px;
+
+}
+
+#course-title{
+    display:block;
+    text-align: center;
+    /* background:aquamarine; */
+    /* padding: 15px; */
+    margin-bottom: 0;
+}
+
+nav{
+    background:aquamarine;
+    background-color: lightgreen;
+    list-style: none;
+    margin-top:0;
+    /* display:flex; */
+
+}
+
+nav ul{
+    display:flex;
+    list-style:none ;
+    justify-content: center;
+    /* justify-content: space-evenly; */
+    
+}
+#final-project a{
+    color:green;
+    /* background-color: black; */
+}
+nav{
+    justify-content: center;
+}
+
+nav ul li {
+    flex:1 1 100%;
+    text-align: center;
+
+}
+
+li:hover{
+    background-color:aquamarine ;
+    /* background-color:aqua ; */
+
+    /* transform: scale(1.5); */
+    /* border:1px solid blue */
+}
+h6{
+    float: right;
+    color:#fff
+}
+
+a{
+    text-decoration: none;
+    color:brown
+}
+
+#maindiv{
+    display: grid;
+    grid-template-columns:2fr 1fr;
+    max-width: 1050px;
+    align-items: center;
+}
+
+main{
+    align-items: center;
+}
+
+footer{
+    text-align: center;
+    background-color: green;
+    padding: 5px;
+
+}
+
+.highlight {
+	color: navy;
+	font-weight: 700;
+	font-family: hebrew;
+}
+
+
